@@ -58,3 +58,7 @@ Every helper takes templ's `ctx`, which `Render` connects to the request.
 Server-rendered HTML plus small interactive parts works well with Templ. The example app in [laravel-topcoat/go-templ](https://github.com/nick-friedrich/laravel-topcoat/tree/main/go-templ) mounts Svelte 5 components on `data-island` elements, and loads Svelte only on pages that have one.
 
 Built for Laravel for Go v0.1.x. Not affiliated with Laravel.
+
+## License
+
+MIT, see [LICENSE](LICENSE).
